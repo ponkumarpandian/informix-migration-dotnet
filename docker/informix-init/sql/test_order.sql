@@ -1,0 +1,1 @@
+INSERT INTO orders (customer_id, required_date, status, payment_method, subtotal, tax_amount, shipping_cost, total_amount, notes) VALUES (1, '2026-03-10', 'CONFIRMED', 'CREDIT', 899.99, 72.00, 9.99, 981.98, 'Gift wrap please');

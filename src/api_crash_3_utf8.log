@@ -1,0 +1,133 @@
+﻿warn: Microsoft.AspNetCore.Hosting.Diagnostics[15]
+      Overriding HTTP_PORTS '8080' and HTTPS_PORTS ''. Binding to values defined by URLS instead 'http://+:8080'.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (127ms) [Parameters=[@__customerId_0='?' (Size = 8) (DbType = Int64)], CommandType='Text', CommandTimeout='30']
+      SELECT FIRST 1 c.customer_id, c.first_name, c.last_name, c.email, c.phone, c.address, c.city, c.state, c.zip_code, c.status, c.credit_limit, c.loyalty_points
+      FROM customers AS c
+      WHERE c.customer_id = @__customerId_0
+fail: Microsoft.EntityFrameworkCore.Query[10100]
+      An exception occurred while iterating over the results of a query for context type 'InformixMigration.Infrastructure.Data.InformixDbContext'.
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method20(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method20(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+fail: InformixMigration.Api.Middleware.GlobalExceptionMiddleware[0]
+      Unhandled exception
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method20(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+         at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+         at InformixMigration.Infrastructure.Repositories.CustomerRepository.GetByIdAsync(Int32 customerId) in /src/Infrastructure/Repositories/CustomerRepository.cs:line 21
+         at InformixMigration.Api.Endpoints.CustomerEndpoints.<>c.<<MapCustomerEndpoints>b__0_0>d.MoveNext() in /src/Api/Endpoints/CustomerEndpoints.cs:line 19
+      --- End of stack trace from previous location ---
+         at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+         at InformixMigration.Api.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in /src/Api/Middleware/GlobalExceptionMiddleware.cs:line 26
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__customerId_0='?' (Size = 8) (DbType = Int64)], CommandType='Text', CommandTimeout='30']
+      SELECT o.order_id, o.order_date, o.status, o.total_amount, o.subtotal
+      FROM orders AS o
+      WHERE o.customer_id = @__customerId_0
+      ORDER BY o.order_date DESC
+fail: Microsoft.EntityFrameworkCore.Query[10100]
+      An exception occurred while iterating over the results of a query for context type 'InformixMigration.Infrastructure.Data.InformixDbContext'.
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method23(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method23(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+fail: InformixMigration.Api.Middleware.GlobalExceptionMiddleware[0]
+      Unhandled exception
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method23(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+         at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+         at InformixMigration.Infrastructure.Repositories.OrderRepository.GetByCustomerAsync(Int32 customerId, Int32 days, String status) in /src/Infrastructure/Repositories/OrderRepository.cs:line 25
+         at InformixMigration.Api.Endpoints.OrderEndpoints.<>c.<<MapOrderEndpoints>b__0_0>d.MoveNext() in /src/Api/Endpoints/OrderEndpoints.cs:line 22
+      --- End of stack trace from previous location ---
+         at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+         at InformixMigration.Api.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in /src/Api/Middleware/GlobalExceptionMiddleware.cs:line 26
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__productId_0='?' (Size = 8) (DbType = Int64)], CommandType='Text', CommandTimeout='30']
+      SELECT p.product_code, p.product_name, i.warehouse_code, i.quantity_on_hand, i.quantity_on_hand - i.quantity_reserved
+      FROM inventory AS i
+      INNER JOIN products AS p ON i.product_id = p.product_id
+      WHERE i.product_id = @__productId_0
+      ORDER BY i.warehouse_code
+fail: Microsoft.EntityFrameworkCore.Query[10100]
+      An exception occurred while iterating over the results of a query for context type 'InformixMigration.Infrastructure.Data.InformixDbContext'.
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method26(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method26(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+fail: InformixMigration.Api.Middleware.GlobalExceptionMiddleware[0]
+      Unhandled exception
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method26(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+         at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+         at InformixMigration.Infrastructure.Repositories.ProductRepository.GetStockAsync(Int32 productId) in /src/Infrastructure/Repositories/ProductRepository.cs:line 22
+         at InformixMigration.Api.Endpoints.InventoryEndpoints.<>c.<<MapInventoryEndpoints>b__0_0>d.MoveNext() in /src/Api/Endpoints/InventoryEndpoints.cs:line 17
+      --- End of stack trace from previous location ---
+         at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+         at InformixMigration.Api.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in /src/Api/Middleware/GlobalExceptionMiddleware.cs:line 26
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__p_1='?' (Size = 4) (DbType = Int32), @__minSpend_0='?' (Size = 16) (DbType = Decimal)], CommandType='Text', CommandTimeout='30']
+      SELECT FIRST @__p_1 c.customer_id AS CustomerId, (c.first_name || ' ') || c.last_name AS FullName, c.status AS Status, COUNT(*) AS OrderCount, COALESCE(SUM(o.total_amount), 0.0) AS TotalSpent, AVG(o.total_amount) AS AvgOrder, c.loyalty_points AS LoyaltyPoints
+      FROM customers AS c
+      INNER JOIN orders AS o ON c.customer_id = o.customer_id
+      WHERE o.status <> 'CANCELLED'
+      GROUP BY c.customer_id, c.first_name, c.last_name, c.status, c.loyalty_points
+      HAVING COALESCE(SUM(o.total_amount), 0.0) >= @__minSpend_0
+      ORDER BY COALESCE(SUM(o.total_amount), 0.0) DESC
+fail: Microsoft.EntityFrameworkCore.Query[10100]
+      An exception occurred while iterating over the results of a query for context type 'InformixMigration.Infrastructure.Data.InformixDbContext'.
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method29(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method29(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+fail: InformixMigration.Api.Middleware.GlobalExceptionMiddleware[0]
+      Unhandled exception
+      System.InvalidCastException: Specified cast is not valid.
+         at IBM.Data.Db2.DB2DataWrapper.get_Int64Value()
+         at IBM.Data.Db2.DB2DataReader.GetInt64(Int32 i)
+         at lambda_method29(Closure, QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator)
+         at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+         at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+         at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+         at InformixMigration.Infrastructure.Repositories.ReportRepository.GetTopCustomersAsync(Int32 limit, Decimal minSpend) in /src/Infrastructure/Repositories/ReportRepository.cs:line 86
+         at InformixMigration.Api.Endpoints.ReportEndpoints.<>c.<<MapReportEndpoints>b__0_2>d.MoveNext() in /src/Api/Endpoints/ReportAndCategoryEndpoints.cs:line 28
+      --- End of stack trace from previous location ---
+         at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)
+         at InformixMigration.Api.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in /src/Api/Middleware/GlobalExceptionMiddleware.cs:line 26

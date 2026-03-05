@@ -1,0 +1,217 @@
+﻿docker : #0 building with "desktop-linux" instance using docker 
+driver
+At line:1 char:53
++ ... ormix-api ; docker build --no-cache --progress=plain -t 
+informix-api  ...
++                 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g do 
+   cker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.21kB 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for mcr.microsoft.com/dotnet/sdk:8.0
+#2 DONE 0.1s
+
+#3 [internal] load metadata for mcr.microsoft.com/dotnet/aspnet:8.0
+#3 DONE 0.2s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B 0.0s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [runtime 1/4] FROM mcr.microsoft.com/dotnet/aspnet:8.0@sha256:88c
+86e5469c2b69969e07343193fd3dbe4ff6936d95b994dbfa27348299af111
+#6 resolve mcr.microsoft.com/dotnet/aspnet:8.0@sha256:88c86e5469c2b6
+9969e07343193fd3dbe4ff6936d95b994dbfa27348299af111
+#6 resolve mcr.microsoft.com/dotnet/aspnet:8.0@sha256:88c86e5469c2b6
+9969e07343193fd3dbe4ff6936d95b994dbfa27348299af111 0.2s done
+#6 DONE 0.3s
+
+#7 [build  1/10] FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:bfb6ed
+602caa605141700aea7dc7d42574b74b704368e67d683c71a002123808
+#7 resolve mcr.microsoft.com/dotnet/sdk:8.0@sha256:bfb6ed602caa60514
+1700aea7dc7d42574b74b704368e67d683c71a002123808
+#7 resolve mcr.microsoft.com/dotnet/sdk:8.0@sha256:bfb6ed602caa60514
+1700aea7dc7d42574b74b704368e67d683c71a002123808 0.2s done
+#7 DONE 0.3s
+
+#8 [runtime 2/4] WORKDIR /app
+#8 CACHED
+
+#9 [build  2/10] WORKDIR /src
+#9 CACHED
+
+#5 [internal] load build context
+#5 transferring context: 62.21kB 0.1s done
+#5 DONE 0.3s
+
+#10 [runtime 3/4] RUN apt-get update     && apt-get install -y 
+--no-install-recommends libxml2     && rm -rf /var/lib/apt/lists/*
+#10 ...
+
+#11 [build  3/10] COPY InformixMigration.sln .
+#11 DONE 0.2s
+
+#12 [build  4/10] COPY Core/InformixMigration.Core.csproj           
+          Core/
+#12 DONE 0.3s
+
+#10 [runtime 3/4] RUN apt-get update     && apt-get install -y 
+--no-install-recommends libxml2     && rm -rf /var/lib/apt/lists/*
+#10 0.778 Get:1 http://deb.debian.org/debian bookworm InRelease 
+[151 kB]
+#10 0.815 Get:2 http://deb.debian.org/debian bookworm-updates 
+InRelease [55.4 kB]
+#10 0.831 Get:3 http://deb.debian.org/debian-security 
+bookworm-security InRelease [48.0 kB]
+#10 0.997 Get:4 http://deb.debian.org/debian bookworm/main amd64 
+Packages [8792 kB]
+#10 ...
+
+#13 [build  5/10] COPY 
+Infrastructure/InformixMigration.Infrastructure.csproj 
+Infrastructure/
+#13 DONE 0.3s
+
+#14 [build  6/10] COPY 
+Application/InformixMigration.Application.csproj       Application/
+#14 DONE 0.3s
+
+#10 [runtime 3/4] RUN apt-get update     && apt-get install -y 
+--no-install-recommends libxml2     && rm -rf /var/lib/apt/lists/*
+#10 ...
+
+#15 [build  7/10] COPY Api/InformixMigration.Api.csproj             
+          Api/
+#15 DONE 0.3s
+
+#16 [build  8/10] RUN dotnet restore 
+Api/InformixMigration.Api.csproj
+#16 2.905   Determining projects to restore...
+#16 6.609   Restored /src/Core/InformixMigration.Core.csproj (in 
+245 ms).
+#16 ...
+
+#10 [runtime 3/4] RUN apt-get update     && apt-get install -y 
+--no-install-recommends libxml2     && rm -rf /var/lib/apt/lists/*
+#10 2.319 Get:5 http://deb.debian.org/debian bookworm-updates/main 
+amd64 Packages [6924 B]
+#10 2.327 Get:6 http://deb.debian.org/debian-security 
+bookworm-security/main amd64 Packages [293 kB]
+#10 4.903 Fetched 9346 kB in 4s (2265 kB/s)
+#10 4.903 Reading package lists...
+#10 7.136 Reading package lists...
+#10 8.271 Building dependency tree...
+#10 8.583 Reading state information...
+#10 9.095 The following NEW packages will be installed:
+#10 9.102   libxml2
+#10 9.225 0 upgraded, 1 newly installed, 0 to remove and 0 not 
+upgraded.
+#10 9.225 Need to get 688 kB of archives.
+#10 9.225 After this operation, 1912 kB of additional disk space 
+will be used.
+#10 9.225 Get:1 http://deb.debian.org/debian bookworm/main amd64 
+libxml2 amd64 2.9.14+dfsg-1.3~deb12u5 [688 kB]
+#10 10.45 debconf: delaying package configuration, since apt-utils 
+is not installed
+#10 10.63 Fetched 688 kB in 0s (1427 kB/s)
+#10 10.95 Selecting previously unselected package libxml2:amd64.
+#10 10.95 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6601 files and directories currently 
+installed.)
+#10 11.04 Preparing to unpack 
+.../libxml2_2.9.14+dfsg-1.3~deb12u5_amd64.deb ...
+#10 11.19 Unpacking libxml2:amd64 (2.9.14+dfsg-1.3~deb12u5) ...
+#10 11.99 Setting up libxml2:amd64 (2.9.14+dfsg-1.3~deb12u5) ...
+#10 12.18 Processing triggers for libc-bin (2.36-9+deb12u13) ...
+#10 ...
+
+#16 [build  8/10] RUN dotnet restore 
+Api/InformixMigration.Api.csproj
+#16 10.48   Restored 
+/src/Application/InformixMigration.Application.csproj (in 4.2 sec).
+#16 ...
+
+#10 [runtime 3/4] RUN apt-get update     && apt-get install -y 
+--no-install-recommends libxml2     && rm -rf /var/lib/apt/lists/*
+#10 DONE 12.7s
+
+#16 [build  8/10] RUN dotnet restore 
+Api/InformixMigration.Api.csproj
+#16 25.51   Restored 
+/src/Infrastructure/InformixMigration.Infrastructure.csproj (in 
+19.22 sec).
+#16 25.52   Restored /src/Api/InformixMigration.Api.csproj (in 
+19.23 sec).
+#16 DONE 26.8s
+
+#17 [build  9/10] COPY . .
+#17 DONE 0.3s
+
+#18 [build 10/10] RUN dotnet publish 
+Api/InformixMigration.Api.csproj -c Release -o /app/publish
+#18 2.429   Determining projects to restore...
+#18 6.495   All projects are up-to-date for restore.
+#18 14.75   InformixMigration.Core -> 
+/src/Core/bin/Release/net8.0/InformixMigration.Core.dll
+#18 17.80   InformixMigration.Application -> /src/Application/bin/Re
+lease/net8.0/InformixMigration.Application.dll
+#18 19.72   InformixMigration.Infrastructure -> /src/Infrastructure/
+bin/Release/net8.0/InformixMigration.Infrastructure.dll
+#18 22.29   InformixMigration.Api -> 
+/src/Api/bin/Release/net8.0/InformixMigration.Api.dll
+#18 22.90   InformixMigration.Api -> /app/publish/
+#18 DONE 23.7s
+
+#19 [runtime 4/4] COPY --from=build /app/publish .
+#19 DONE 1.6s
+
+#20 exporting to image
+#20 exporting layers
+#20 exporting layers 12.9s done
+#20 exporting manifest sha256:fde24fb874c9a1c4df87b1ea4605bc6f350003
+36bd8812973c0c742f2744bac5
+#20 exporting manifest sha256:fde24fb874c9a1c4df87b1ea4605bc6f350003
+36bd8812973c0c742f2744bac5 0.1s done
+#20 exporting config sha256:a3bf89609e90f89a23e340d513285c186415f77e
+85331472e62a1b37cf31f509 0.1s done
+#20 exporting attestation manifest sha256:33cffd617b641d729a44b50a72
+1e851148b84e4e86b89cf687b8169e1e67325b
+#20 exporting attestation manifest sha256:33cffd617b641d729a44b50a72
+1e851148b84e4e86b89cf687b8169e1e67325b 0.3s done
+#20 exporting manifest list sha256:1196947cc3a2dbc2137aed2a534735551
+14ede5a50490cba5238af4d562dc22e
+#20 exporting manifest list sha256:1196947cc3a2dbc2137aed2a534735551
+14ede5a50490cba5238af4d562dc22e 0.1s done
+#20 naming to docker.io/library/informix-api:latest 0.0s done
+#20 unpacking to docker.io/library/informix-api:latest
+#20 unpacking to docker.io/library/informix-api:latest 5.1s done
+#20 DONE 18.7s

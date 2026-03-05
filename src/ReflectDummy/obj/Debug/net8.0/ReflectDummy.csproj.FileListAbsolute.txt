@@ -1,0 +1,5 @@
+/app/obj/Debug/net8.0/ReflectDummy.csproj.AssemblyReference.cache
+/app/obj/Debug/net8.0/ReflectDummy.GeneratedMSBuildEditorConfig.editorconfig
+/app/obj/Debug/net8.0/ReflectDummy.AssemblyInfoInputs.cache
+/app/obj/Debug/net8.0/ReflectDummy.AssemblyInfo.cs
+/app/obj/Debug/net8.0/ReflectDummy.csproj.CoreCompileInputs.cache

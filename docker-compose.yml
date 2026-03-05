@@ -1,0 +1,29 @@
+services:
+  informix:
+    image: ibmcom/informix-developer-database:latest
+    container_name: informix-local
+    hostname: informix
+    ports:
+      - "9088:9088"   # ADO.NET / JDBC (SQLI protocol)
+      - "9089:9089"   # DRDA protocol
+    environment:
+      LICENSE: accept
+      DB_INIT: 1
+      # Pre-creates a database called 'migration_db' on first start
+      DBNAME: migration_db
+    volumes:
+      # Persist data between restarts
+      - informix_data:/opt/ibm/data
+      # SQL init scripts — run automatically on first DB creation
+      - ./docker/informix-init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      # Source Informix env (adds dbaccess to PATH) then run a simple numeric query
+      test: ["CMD-SHELL", "source /opt/ibm/scripts/informix_inf.env && echo 'SELECT tabid FROM systables WHERE tabid=1;' | dbaccess sysmaster - 2>&1 | grep -q 'row'"]
+      interval: 15s
+      timeout: 15s
+      retries: 10
+      start_period: 120s
+    restart: unless-stopped
+
+volumes:
+  informix_data:

@@ -1,0 +1,269 @@
+﻿[2026-03-04T16:04:32Z] >>>
+[2026-03-04T16:04:32Z] >>>    LICENSE: ACCEPT
+[2026-03-04T16:04:32Z] >>>    LICENSE_SERVER: 
+[2026-03-04T16:04:32Z] >>>    DBA_USER: 
+[2026-03-04T16:04:32Z] >>>    INFORMIX_PASSWORD: in4mix
+[2026-03-04T16:04:32Z] >>>    DBA_PASSWORD: 
+[2026-03-04T16:04:32Z] >>>    HQADMIN_PASSWORD: Passw0rd
+[2026-03-04T16:04:32Z] >>>    USER_MANAGEMENT: 
+[2026-03-04T16:04:32Z] >>>    SIZE: SMALL
+[2026-03-04T16:04:32Z] >>>    TYPE: OLTP
+[2026-03-04T16:04:32Z] >>>    STORAGE: 
+[2026-03-04T16:04:32Z] >>>    MEMORY_PERCENTAGE: 
+[2026-03-04T16:04:32Z] >>>    CPU_PERCENTAGE: 
+[2026-03-04T16:04:32Z] >>>    BUFFERS_PERCENTAGE: 80
+[2026-03-04T16:04:33Z] >>>    SHMVIRT_PERCENTAGE: 19
+[2026-03-04T16:04:33Z] >>>    NONPDQ_PERCENTAGE: 1
+[2026-03-04T16:04:33Z] >>>    DISK_ENCRYPTION: OFF
+[2026-03-04T16:04:33Z] >>>    DEBUG: OFF
+[2026-03-04T16:04:33Z] >>>
+[2026-03-04T16:04:33Z] >>>    MAPPED_HOSTNAME: informix
+[2026-03-04T16:04:33Z] >>>    MAPPED_SQLI_PORT: 9088
+[2026-03-04T16:04:33Z] >>>
+[2026-03-04T16:04:33Z] >>>    ONCONFIG_FILE: 
+[2026-03-04T16:04:33Z] >>>    SQLHOSTS_FILE: 
+[2026-03-04T16:04:33Z] >>>    REST_PROP_FILE: 
+[2026-03-04T16:04:33Z] >>>    MONGO_PROP_FILE: 
+[2026-03-04T16:04:33Z] >>>    MQTT_PROP_FILE: 
+[2026-03-04T16:04:33Z] >>>    DBSERVERNAME: 
+[2026-03-04T16:04:33Z] >>>    DBSERVERALIAS: 
+[2026-03-04T16:04:33Z] >>>    INIT_FILE: 
+[2026-03-04T16:04:33Z] >>>    RUN_FILE_PRE_INIT: 
+[2026-03-04T16:04:33Z] >>>    RUN_FILE_POST_INIT: 
+[2026-03-04T16:04:33Z] >>>    CONFIGURE_INIT: 
+[2026-03-04T16:04:33Z] >>>    EDITION_INSTALLER: 
+[2026-03-04T16:04:33Z] >>>
+[2026-03-04T16:04:33Z] >>>    PORT_DRDA: ON
+[2026-03-04T16:04:33Z] >>>    PORT_REST: ON
+[2026-03-04T16:04:33Z] >>>    PORT_MONGO: ON
+[2026-03-04T16:04:33Z] >>>    PORT_MQTT: ON
+[2026-03-04T16:04:33Z] >>>    TLS_CONNECTIONS: OFF
+[2026-03-04T16:04:33Z] >>>    TLS_CONNECTIONS_STATUS_FILE: /opt/ibm/config/tls_connections_status_file
+[2026-03-04T16:04:33Z] >>>    WL_CREDENTIALS_STATUS_FILE: /opt/ibm/config/wl_credentials_status_file
+[2026-03-04T16:04:33Z] >>>
+[2026-03-04T16:04:33Z] >>>    HA: 
+[2026-03-04T16:04:33Z] >>>    HA_PRIMARY: 
+[2026-03-04T16:04:33Z] >>>    HA_PRI_DBSERVERNAME: 
+[2026-03-04T16:04:33Z] >>>    HQSERVER: 
+[2026-03-04T16:04:33Z] >>>    HQAGENT: 
+[2026-03-04T16:04:33Z] >>>    HQSETUP: 
+[2026-03-04T16:04:33Z] >>>    HQSERVER_MAPPED_HOSTNAME: 
+[2026-03-04T16:04:33Z] >>>    HQSERVER_MAPPED_HTTP_PORT: 8080
+[2026-03-04T16:04:33Z] >>>    HQSERVER_MAPPED_HTTPS_PORT: 8081
+[2026-03-04T16:04:33Z] >>>
+[2026-03-04T16:04:33Z] >>>    Start container
+[2026-03-04T16:04:33Z] >>>    Continue with existing connection setup
+[2026-03-04T16:04:33Z] >>>    Check for edition installer
+[2026-03-04T16:04:33Z] >>>    Create data directories
+[2026-03-04T16:04:33Z] >>>        /opt/ibm/data
+[2026-03-04T16:04:33Z] >>>    [COMPLETED]
+[2026-03-04T16:04:33Z] >>>    Create sqlhosts file
+[2026-03-04T16:04:33Z] >>>        /opt/ibm/informix/etc/sqlhosts
+[2026-03-04T16:04:33Z] >>>        /opt/ibm/config/sqlhosts FILEEXISTS=0
+[2026-03-04T16:04:33Z] >>>        Create default sqlhosts
+[2026-03-04T16:04:33Z] >>>        touch /opt/ibm/config/sqlhosts
+[2026-03-04T16:04:34Z] >>>    [COMPLETED]
+[2026-03-04T16:04:34Z] >>>    Create ONCONFIG file
+[2026-03-04T16:04:34Z] >>>        /opt/ibm/informix/etc/onconfig
+[2026-03-04T16:04:34Z] >>>        Create DEFAULT onconfig
+[2026-03-04T16:04:34Z] >>>        Copy onconfig.std  /opt/ibm/config/onconfig
+[2026-03-04T16:04:34Z] >>>        Set up small system
+[2026-03-04T16:04:34Z] >>>    MODIFY ONCONFIG: /opt/ibm/scripts/informix_config.small
+[2026-03-04T16:04:34Z] >>>    MODIFY ONCONFIG: /opt/ibm/informix/etc/onconfig
+[2026-03-04T16:04:34Z] >>>    ONCONFIG UPDATE: AUTO_TUNE - 1
+[2026-03-04T16:04:34Z] >>>    ONCONFIG UPDATE: DIRECT_IO - 1
+docker : Warning: The IBM Informix Dynamic Server 
+Developer Edition license restriction limits
+At line:1 char:1
++ docker logs informix-local 2>&1 | Out-File 
+-Encoding utf8 C:\src\Info ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warn 
+   ing: The IB...triction limits:String) [], Rem  
+  oteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+the total shared memory size for this server to 
+16777216 KB. The
+maximum allowable shared memory will be set to 
+this size. (SHMTOTAL)
+[2026-03-04T16:04:34Z] >>>    ONCONFIG UPDATE: DUMPSHMEM - 0
+[2026-03-04T16:04:34Z] >>>    ONCONFIG UPDATE: LOGFILES - 10
+[2026-03-04T16:04:34Z] >>>    ONCONFIG UPDATE: LOGBUFF - 128
+[2026-03-04T16:04:34Z] >>>    ONCONFIG UPDATE: PHYSBUFF - 128
+[2026-03-04T16:04:34Z] >>>    ONCONFIG UPDATE: ROOTSIZE - 350000
+[2026-03-04T16:04:34Z] >>>    ONCONFIG UPDATE: SINGLE_CPU_VP - 1
+[2026-03-04T16:04:35Z] >>>    [COMPLETED]
+[2026-03-04T16:04:35Z] >>>    Set up sch_init_informix.sql file
+[2026-03-04T16:04:35Z] >>>        Use small setup sch_init_informix.sql
+[2026-03-04T16:04:35Z] >>>    [COMPLETED]
+[2026-03-04T16:04:35Z] >>>    Update hostname in file(s)
+[2026-03-04T16:04:35Z] >>>        /opt/ibm/informix/etc/sqlhosts
+[2026-03-04T16:04:35Z] >>>    Updating HOSTNAME in /opt/ibm/informix/etc/sqlhosts
+[2026-03-04T16:04:35Z] >>>    [COMPLETED]
+[2026-03-04T16:04:35Z] >>>    Create MSGPATH file
+[2026-03-04T16:04:35Z] >>>        /opt/ibm/data/logs/online.log
+[2026-03-04T16:04:35Z] >>>    [COMPLETED]
+[2026-03-04T16:04:35Z] >>>    Create rootdbs
+[2026-03-04T16:04:35Z] >>>        /opt/ibm/data/spaces/rootdbs.000
+[2026-03-04T16:04:35Z] >>>    [COMPLETED]
+[2026-03-04T16:04:35Z] >>>    Run informix_custom_install.sh
+[2026-03-04T16:04:35Z] >>>    Remove existing WL properties files
+[2026-03-04T16:04:35Z] >>>    Clean up existing server
+[2026-03-04T16:04:35Z] >>>    INFORMIX_CLEAN param1: ALWAYS
+[2026-03-04T16:04:35Z] >>>    Clean up oninit processes
+[2026-03-04T16:04:35Z] >>>        PIDS: 
+[2026-03-04T16:04:35Z] >>>    Remaining oninit processes - if any
+[2026-03-04T16:04:35Z] >>>        PIDS: 
+[2026-03-04T16:04:35Z] >>>    Clean up all SHM
+[2026-03-04T16:04:35Z] >>>    Clean up all SEM
+[2026-03-04T16:04:35Z] >>>    Informix disk initialization
+[2026-03-04T16:04:46Z] >>>        Waiting for sysadmin 
+[2026-03-04T16:04:51Z] >>>        Waiting for sysadmin 
+[2026-03-04T16:04:56Z] >>>        Waiting for sysadmin 
+[2026-03-04T16:05:01Z] >>>        Waiting for sysadmin 
+[2026-03-04T16:05:07Z] >>>        Waiting for sysadmin 
+[2026-03-04T16:05:12Z] >>>        Waiting for sysadmin 
+[2026-03-04T16:05:17Z] >>>        Waiting for sysadmin 
+[2026-03-04T16:05:19Z] >>>    [COMPLETED]
+[2026-03-04T16:05:19Z] >>>    Set up Wire Listener (WL)
+[2026-03-04T16:05:19Z] >>>    Start WL (2026-03-04T16:05:19Z)
+[2026-03-04T16:05:19Z] >>>        Create default WL Mongo properties file
+[2026-03-04T16:05:19Z] >>>        WL Mongo: 0 0
+[2026-03-04T16:05:19Z] >>>        WL: REST properties file /opt/ibm/config/wl_rest.properties does not exist
+[2026-03-04T16:05:19Z] >>>        Create default WL REST properties file
+[2026-03-04T16:05:19Z] >>>        WL REST: 0 0
+[2026-03-04T16:05:19Z] >>>        Create default WL MQTT properties
+[2026-03-04T16:05:19Z] >>>        WL MQTT: 0 0
+[2026-03-04T16:05:20Z] >>>        WL cmd: java  -jar '/opt/ibm/informix'/bin/jsonListener.jar  -config /opt/ibm/informix/etc/wl_rest.properties  -config /opt/ibm/informix/etc/wl_mongo.properties  -config /opt/ibm/informix/etc/wl_mqtt.properties  -logfile /opt/ibm/informix/etc/json_listener_logging.log -loglevel info -start & 
+[2026-03-04T16:05:20Z] >>>    [COMPLETED]
+[2026-03-04T16:05:20Z] >>>    Execute init-startup scripts
+[2026-03-04T16:05:20Z] >>>    [COMPLETED]
+[2026-03-04T16:05:20Z] >>>    ###
+[2026-03-04T16:05:20Z] >>>    ###    Informix container login information:
+[2026-03-04T16:05:20Z] >>>    ###        user:            informix
+[2026-03-04T16:05:20Z] >>>    ###        password:        in4mix
+[2026-03-04T16:05:20Z] >>>    ###
+[2026-03-04T16:05:20Z] >>>    ###    Type exit to quit the startup shell
+[2026-03-04T16:05:20Z] >>>    ###        This will stop the container
+[2026-03-04T16:05:20Z] >>>    ###
+[2026-03-04T16:05:20Z] >>>    ###    For interactive shell run:
+[2026-03-04T16:05:20Z] >>>    ###        docker exec -it <container-name | -id> bash
+[2026-03-04T16:05:20Z] >>>    ###
+[2026-03-04T16:05:20Z] >>>    ###    To start the container run:
+[2026-03-04T16:05:20Z] >>>    ###        docker start <container-name | -id>
+[2026-03-04T16:05:20Z] >>>    ###
+[2026-03-04T16:05:20Z] >>>    ###    To safely shut down the container run:
+[2026-03-04T16:05:20Z] >>>    ###        docker stop <container-name | -id>
+[2026-03-04T16:05:20Z] >>>    ###
+16:04:35  IBM Informix Dynamic Server Started.
+16:04:35  Requested shared memory segment size rounded from 4500KB to 4992KB
+16:04:36  Could not disable priority aging: errno = 13
+
+Wed Mar  4 16:04:37 2026
+
+16:04:37  Requested shared memory segment size rounded from 111028KB to 111032KB
+16:04:38  Successfully added a bufferpool of page size 2K.
+
+16:04:38  Event alarms enabled.  ALARMPROG = '/opt/ibm/informix/etc/alarmprogram.sh'
+16:04:38  Booting Language <c> from module <>
+16:04:38  Loading Module <CNULL>
+16:04:38  Booting Language <builtin> from module <>
+16:04:38  Loading Module <BUILTINNULL>
+16:04:43  Could not disable priority aging: errno = 13
+16:04:43  Dynamically allocated new virtual shared memory segment (size 8192KB)
+16:04:43  Memory sizes:resident:4992 KB, virtual:32656 KB, message:0, bufferpool:111032, SHMTOTAL:16777216 KB
+2026-03-04 16:04:43.170  DR: DRAUTO is 0 (Off)
+2026-03-04 16:04:43.170  DR: ENCRYPT_HDR is 0 (HDR encryption Disabled)
+2026-03-04 16:04:43.170  Event notification facility epoll enabled.
+2026-03-04 16:04:43.299  IBM Informix Dynamic Server Version 14.10.FC7W1DE
+2026-03-04 16:04:43.300  Performance Advisory: Currently IBM Informix Dynamic Server cannot 
+          support KAIO on the device containing
+          '/opt/ibm/data/spaces/rootdbs.000'
+2026-03-04 16:04:43.300   Results: Direct and concurrent I/O are disabled for this chunk.
+2026-03-04 16:04:43.300   Action: Standard AIO (possibly buffered) will be used for I/O 
+           to this chunk.
+2026-03-04 16:04:45.406  IBM Informix Dynamic Server Initialized -- Complete Disk Initialized.
+2026-03-04 16:04:45.411  Started 1 B-tree scanners.
+2026-03-04 16:04:45.411  B-tree scanner threshold set at 5000.
+2026-03-04 16:04:45.411  B-tree scanner range scan size set to -1.
+2026-03-04 16:04:45.411  B-tree scanner ALICE mode set to 6.
+2026-03-04 16:04:45.411  B-tree scanner index compression level set to med.
+2026-03-04 16:04:45.459  Dataskip is now OFF for all dbspaces
+2026-03-04 16:04:45.491  Building 'sysmaster' database ...
+2026-03-04 16:04:45.547  Checkpoint Completed:  duration was 0 seconds.
+2026-03-04 16:04:45.547  Wed Mar  4 - loguniq 1, logpos 0x418, timestamp: 0xae Interval: 2
+
+2026-03-04 16:04:45.547  Maximum server connections 0 
+2026-03-04 16:04:45.547  Checkpoint Statistics - Avg. Txn Block Time 0.000, # Txns blocked 1, Plog used 6, Llog used 1
+
+2026-03-04 16:04:45.551  On-Line Mode
+2026-03-04 16:04:49.099  Performance Advisory: Based on the current workload, the physical log might be too small to 
+accommodate the time it takes to flush the buffer pool.
+2026-03-04 16:04:49.099   Results: The server might block transactions during checkpoints.
+2026-03-04 16:04:49.099   Action: If transactions are blocked during the checkpoint, increase the size of the
+ physical log to at least 716800 KB.
+2026-03-04 16:04:49.099  Performance Advisory: The physical log is too small for automatic checkpoints.
+2026-03-04 16:04:49.099   Results: Automatic checkpoints are disabled.
+2026-03-04 16:04:49.099   Action: To enable automatic checkpoints, increase the physical log to at least 716800 KB.
+2026-03-04 16:04:50.204  Dynamically allocated new virtual shared memory segment (size 8192KB)
+2026-03-04 16:04:50.204  Memory sizes:resident:4992 KB, virtual:40848 KB, message:0, bufferpool:111032, SHMTOTAL:16777216 KB
+2026-03-04 16:04:54.152  Booting Language <spl> from module <>
+2026-03-04 16:04:54.152  Loading Module <SPLNULL>
+2026-03-04 16:04:57.078  Unloading Module <SPLNULL>
+2026-03-04 16:04:57.109  Loading Module <SPLNULL>
+2026-03-04 16:05:02.525  Checkpoint Completed:  duration was 0 seconds.
+2026-03-04 16:05:02.525  Wed Mar  4 - loguniq 1, logpos 0x12e1018, timestamp: 0x145b6 Interval: 3
+
+2026-03-04 16:05:02.525  Maximum server connections 1 
+2026-03-04 16:05:02.525  Checkpoint Statistics - Avg. Txn Block Time 0.000, # Txns blocked 0, Plog used 9, Llog used 4833
+
+2026-03-04 16:05:04.108  Logical Log 1 Complete, timestamp: 0x1b4bf.
+2026-03-04 16:05:06.670  Checkpoint Completed:  duration was 0 seconds.
+2026-03-04 16:05:06.670  Wed Mar  4 - loguniq 2, logpos 0x646018, timestamp: 0x1b8ad Interval: 4
+
+2026-03-04 16:05:06.670  Maximum server connections 1 
+2026-03-04 16:05:06.670  Checkpoint Statistics - Avg. Txn Block Time 0.000, # Txns blocked 0, Plog used 30, Llog used 1773
+
+2026-03-04 16:05:10.532  Checkpoint Completed:  duration was 0 seconds.
+2026-03-04 16:05:10.532  Wed Mar  4 - loguniq 2, logpos 0xd33018, timestamp: 0x22b3c Interval: 5
+
+2026-03-04 16:05:10.532  Maximum server connections 1 
+2026-03-04 16:05:10.532  Checkpoint Statistics - Avg. Txn Block Time 0.000, # Txns blocked 0, Plog used 58, Llog used 1773
+
+2026-03-04 16:05:11.315  'sysmaster' database built successfully.
+2026-03-04 16:05:12.109  'sysutils' database built successfully.
+2026-03-04 16:05:12.109  'sysuser' database built successfully.
+2026-03-04 16:05:19.111  Building 'sysadmin' database ...
+2026-03-04 16:05:19.725  Performance Advisory: Logical log file size might be too small for a
+          checkpoint to complete.
+2026-03-04 16:05:19.725   Results: The size of individual logical log files is too small for
+          the current workload, resulting in each log file filling very
+          quickly. If log files fill in less than 30 seconds, the checkpoint
+          might remain blocked because the last log file fills during the time
+          needed to perform the checkpoint.
+2026-03-04 16:05:19.726   Action: Increase the size of the individual logical log files so
+          that it takes at least 30 seconds to fill each one. Look at the
+          online log to determine how quickly the log files are filling, and
+          then increase the size of the files proportionately.
+2026-03-04 16:05:20.109  Logical Log 2 Complete, timestamp: 0x2a344.
+starting rest listener on port 27018
+starting mongo listener on port 27017
+starting mqtt listener on port 27883
+2026-03-04 16:05:21.159  Dynamically allocated new virtual shared memory segment (size 8192KB)
+2026-03-04 16:05:21.159  Memory sizes:resident:4992 KB, virtual:49040 KB, message:0, bufferpool:111032, SHMTOTAL:16777216 KB
+2026-03-04 16:05:24.493  SCHAPI: Using (/opt/ibm/informix/etc/sysadmin/sch_init_informix.sql) to initialize this instance.
+
+2026-03-04 16:05:24.568  SCHAPI: Started dbScheduler thread.
+2026-03-04 16:05:24.568  'sysadmin' database built successfully.
+2026-03-04 16:05:24.589  Auto Registration is synced
+2026-03-04 16:05:24.832  Updating Low Memory Manager to version 11 
+2026-03-04 16:05:24.840  Installing patch to Low Memory Manager code. version(11.01)
+2026-03-04 16:05:25.375  Installing patch to upgrade ph_task code. version(13.10)
+2026-03-04 16:05:25.410  SCHAPI: Started 2 dbWorker threads.
+2026-03-04 16:05:27.676  Checkpoint Completed:  duration was 3 seconds.
+2026-03-04 16:05:27.676  Wed Mar  4 - loguniq 3, logpos 0xa87080, timestamp: 0x35352 Interval: 6
+
+2026-03-04 16:05:27.676  Maximum server connections 1 
+2026-03-04 16:05:27.676  Checkpoint Statistics - Avg. Txn Block Time 0.000, # Txns blocked 1, Plog used 178, Llog used 5302
+

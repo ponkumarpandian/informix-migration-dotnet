@@ -1,0 +1,262 @@
+﻿docker : #0 building with "desktop-linux" instance using docker 
+driver
+At line:1 char:53
++ ... ormix-api ; docker build --no-cache --progress=plain -t 
+informix-api  ...
++                 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g do 
+   cker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.21kB 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for mcr.microsoft.com/dotnet/aspnet:8.0
+#2 ...
+
+#3 [internal] load metadata for mcr.microsoft.com/dotnet/sdk:8.0
+#3 DONE 0.3s
+
+#2 [internal] load metadata for mcr.microsoft.com/dotnet/aspnet:8.0
+#2 DONE 0.3s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B 0.0s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [build  1/10] FROM mcr.microsoft.com/dotnet/sdk:8.0@sha256:bfb6ed
+602caa605141700aea7dc7d42574b74b704368e67d683c71a002123808
+#6 resolve mcr.microsoft.com/dotnet/sdk:8.0@sha256:bfb6ed602caa60514
+1700aea7dc7d42574b74b704368e67d683c71a002123808
+#6 resolve mcr.microsoft.com/dotnet/sdk:8.0@sha256:bfb6ed602caa60514
+1700aea7dc7d42574b74b704368e67d683c71a002123808 0.2s done
+#6 DONE 0.2s
+
+#7 [build  2/10] WORKDIR /src
+#7 CACHED
+
+#8 [runtime 1/4] FROM mcr.microsoft.com/dotnet/aspnet:8.0@sha256:88c
+86e5469c2b69969e07343193fd3dbe4ff6936d95b994dbfa27348299af111
+#8 resolve mcr.microsoft.com/dotnet/aspnet:8.0@sha256:88c86e5469c2b6
+9969e07343193fd3dbe4ff6936d95b994dbfa27348299af111 0.2s done
+#8 DONE 0.2s
+
+#9 [runtime 2/4] WORKDIR /app
+#9 CACHED
+
+#5 [internal] load build context
+#5 transferring context: 81.72kB 0.1s done
+#5 DONE 0.1s
+
+#10 [runtime 3/4] RUN apt-get update     && apt-get install -y 
+--no-install-recommends libxml2     && rm -rf /var/lib/apt/lists/*
+#10 ...
+
+#11 [build  3/10] COPY InformixMigration.sln .
+#11 DONE 0.2s
+
+#12 [build  4/10] COPY Core/InformixMigration.Core.csproj           
+          Core/
+#12 DONE 0.2s
+
+#10 [runtime 3/4] RUN apt-get update     && apt-get install -y 
+--no-install-recommends libxml2     && rm -rf /var/lib/apt/lists/*
+#10 0.677 Get:1 http://deb.debian.org/debian bookworm InRelease 
+[151 kB]
+#10 0.721 Get:2 http://deb.debian.org/debian bookworm-updates 
+InRelease [55.4 kB]
+#10 ...
+
+#13 [build  5/10] COPY 
+Infrastructure/InformixMigration.Infrastructure.csproj 
+Infrastructure/
+#13 DONE 0.3s
+
+#10 [runtime 3/4] RUN apt-get update     && apt-get install -y 
+--no-install-recommends libxml2     && rm -rf /var/lib/apt/lists/*
+#10 0.722 Get:3 http://deb.debian.org/debian-security 
+bookworm-security InRelease [48.0 kB]
+#10 0.892 Get:4 http://deb.debian.org/debian bookworm/main amd64 
+Packages [8792 kB]
+#10 ...
+
+#14 [build  6/10] COPY 
+Application/InformixMigration.Application.csproj       Application/
+#14 DONE 0.3s
+
+#15 [build  7/10] COPY Api/InformixMigration.Api.csproj             
+          Api/
+#15 DONE 0.3s
+
+#10 [runtime 3/4] RUN apt-get update     && apt-get install -y 
+--no-install-recommends libxml2     && rm -rf /var/lib/apt/lists/*
+#10 2.322 Get:5 http://deb.debian.org/debian bookworm-updates/main 
+amd64 Packages [6924 B]
+#10 2.325 Get:6 http://deb.debian.org/debian-security 
+bookworm-security/main amd64 Packages [293 kB]
+#10 5.177 Fetched 9346 kB in 5s (2057 kB/s)
+#10 5.177 Reading package lists...
+#10 6.888 Reading package lists...
+#10 8.436 Building dependency tree...
+#10 8.841 Reading state information...
+#10 9.748 The following NEW packages will be installed:
+#10 9.750   libxml2
+#10 9.999 0 upgraded, 1 newly installed, 0 to remove and 0 not 
+upgraded.
+#10 9.999 Need to get 688 kB of archives.
+#10 9.999 After this operation, 1912 kB of additional disk space 
+will be used.
+#10 9.999 Get:1 http://deb.debian.org/debian bookworm/main amd64 
+libxml2 amd64 2.9.14+dfsg-1.3~deb12u5 [688 kB]
+#10 11.26 debconf: delaying package configuration, since apt-utils 
+is not installed
+#10 11.44 Fetched 688 kB in 0s (1533 kB/s)
+#10 ...
+
+#16 [build  8/10] RUN dotnet restore 
+Api/InformixMigration.Api.csproj
+#16 3.127   Determining projects to restore...
+#16 6.463   Restored /src/Core/InformixMigration.Core.csproj (in 
+253 ms).
+#16 ...
+
+#10 [runtime 3/4] RUN apt-get update     && apt-get install -y 
+--no-install-recommends libxml2     && rm -rf /var/lib/apt/lists/*
+#10 11.80 Selecting previously unselected package libxml2:amd64.
+#10 11.80 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 6601 files and directories currently 
+installed.)
+#10 12.09 Preparing to unpack 
+.../libxml2_2.9.14+dfsg-1.3~deb12u5_amd64.deb ...
+#10 12.28 Unpacking libxml2:amd64 (2.9.14+dfsg-1.3~deb12u5) ...
+#10 12.87 Setting up libxml2:amd64 (2.9.14+dfsg-1.3~deb12u5) ...
+#10 12.99 Processing triggers for libc-bin (2.36-9+deb12u13) ...
+#10 DONE 13.5s
+
+#16 [build  8/10] RUN dotnet restore 
+Api/InformixMigration.Api.csproj
+#16 11.34   Restored 
+/src/Application/InformixMigration.Application.csproj (in 5.2 sec).
+#16 26.33   Restored 
+/src/Infrastructure/InformixMigration.Infrastructure.csproj (in 
+20.19 sec).
+#16 26.33   Restored /src/Api/InformixMigration.Api.csproj (in 
+20.19 sec).
+#16 DONE 27.7s
+
+#17 [build  9/10] COPY . .
+#17 DONE 0.3s
+
+#18 [build 10/10] RUN dotnet publish 
+Api/InformixMigration.Api.csproj -c Release -o /app/publish
+#18 2.965   Determining projects to restore...
+#18 6.106   All projects are up-to-date for restore.
+#18 13.37   InformixMigration.Core -> 
+/src/Core/bin/Release/net8.0/InformixMigration.Core.dll
+#18 15.57   InformixMigration.Application -> /src/Application/bin/Re
+lease/net8.0/InformixMigration.Application.dll
+#18 16.74 
+/src/Infrastructure/Repositories/ReportRepository.cs(39,17): error 
+CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+#18 16.74 
+/src/Infrastructure/Repositories/ReportRepository.cs(40,17): error 
+CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+#18 16.74 
+/src/Infrastructure/Repositories/ReportRepository.cs(41,18): error 
+CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+#18 16.74 
+/src/Infrastructure/Repositories/ReportRepository.cs(41,55): error 
+CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+#18 16.74 
+/src/Infrastructure/Repositories/ReportRepository.cs(107,32): error 
+CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+#18 16.74 
+/src/Infrastructure/Repositories/ReportRepository.cs(108,32): error 
+CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+#18 ERROR: process "/bin/sh -c dotnet publish 
+Api/InformixMigration.Api.csproj -c Release -o /app/publish" did 
+not complete successfully: exit code: 1
+------
+ > [build 10/10] RUN dotnet publish 
+Api/InformixMigration.Api.csproj -c Release -o /app/publish:
+2.965   Determining projects to restore...
+6.106   All projects are up-to-date for restore.
+13.37   InformixMigration.Core -> 
+/src/Core/bin/Release/net8.0/InformixMigration.Core.dll
+15.57   InformixMigration.Application -> /src/Application/bin/Releas
+e/net8.0/InformixMigration.Application.dll
+16.74 /src/Infrastructure/Repositories/ReportRepository.cs(39,17): 
+error CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+16.74 /src/Infrastructure/Repositories/ReportRepository.cs(40,17): 
+error CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+16.74 /src/Infrastructure/Repositories/ReportRepository.cs(41,18): 
+error CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+16.74 /src/Infrastructure/Repositories/ReportRepository.cs(41,55): 
+error CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+16.74 /src/Infrastructure/Repositories/ReportRepository.cs(107,32): 
+error CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+16.74 /src/Infrastructure/Repositories/ReportRepository.cs(108,32): 
+error CS0019: Operator '??' cannot be applied to operands of type 
+'decimal' and 'decimal' 
+[/src/Infrastructure/InformixMigration.Infrastructure.csproj]
+------
+Dockerfile:15
+--------------------
+  13 |     # Copy source and build
+  14 |     COPY . .
+  15 | >>> RUN dotnet publish Api/InformixMigration.Api.csproj -c 
+Release -o /app/publish
+  16 |     
+  17 |     # ---- Runtime Stage ----
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c dotnet 
+publish Api/InformixMigration.Api.csproj -c Release -o 
+/app/publish" did not complete successfully: exit code: 1

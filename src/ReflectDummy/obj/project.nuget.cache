@@ -1,0 +1,105 @@
+{
+  "version": 2,
+  "dgSpecHash": "61QWcNG2EFo=",
+  "success": false,
+  "projectFilePath": "/app/ReflectDummy.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'IBM.EntityFrameworkCore' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='IBM.EntityFrameworkCore'&semVerLevel=2.0.0'.",
+      "libraryId": "IBM.EntityFrameworkCore"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'IBM.EntityFrameworkCore' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='IBM.EntityFrameworkCore'&semVerLevel=2.0.0'.",
+      "libraryId": "IBM.EntityFrameworkCore"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Net.IBM.Data.Db2' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Net.IBM.Data.Db2'&semVerLevel=2.0.0'.",
+      "libraryId": "Net.IBM.Data.Db2"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Net.IBM.Data.Db2' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Net.IBM.Data.Db2'&semVerLevel=2.0.0'.",
+      "libraryId": "Net.IBM.Data.Db2"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.EntityFrameworkCore.Relational' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.EntityFrameworkCore.Relational'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.EntityFrameworkCore.Relational"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.EntityFrameworkCore.Relational' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.EntityFrameworkCore.Relational'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.EntityFrameworkCore.Relational"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.Extensions.Configuration.Abstractions' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.Extensions.Configuration.Abstractions'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.Extensions.Configuration.Abstractions"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.Extensions.Configuration.Abstractions' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.Extensions.Configuration.Abstractions'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.Extensions.Configuration.Abstractions"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.EntityFrameworkCore.Abstractions' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.EntityFrameworkCore.Abstractions'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.EntityFrameworkCore.Abstractions"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.EntityFrameworkCore.Abstractions' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.EntityFrameworkCore.Abstractions'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.EntityFrameworkCore.Abstractions"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.EntityFrameworkCore' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.EntityFrameworkCore'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.EntityFrameworkCore"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.EntityFrameworkCore' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.EntityFrameworkCore'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.EntityFrameworkCore"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.EntityFrameworkCore.Analyzers' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.EntityFrameworkCore.Analyzers'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.EntityFrameworkCore.Analyzers"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.EntityFrameworkCore.Analyzers' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.EntityFrameworkCore.Analyzers'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.EntityFrameworkCore.Analyzers"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.Extensions.Logging' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.Extensions.Logging'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.Extensions.Logging"
+    },
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Failed to retrieve information about 'Microsoft.Extensions.Logging' from remote source 'https://public.dhe.ibm.com/ibmdl/export/pub/software/data/db2/drivers/nuget/FindPackagesById()?id='Microsoft.Extensions.Logging'&semVerLevel=2.0.0'.",
+      "libraryId": "Microsoft.Extensions.Logging"
+    }
+  ]
+}
