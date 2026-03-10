@@ -9,3 +9,4 @@ obj/
 .idea/
 docker-build*.log
 api_crash*.log
+*.txt

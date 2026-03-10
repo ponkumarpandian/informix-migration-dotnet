@@ -25,5 +25,19 @@ services:
       start_period: 120s
     restart: unless-stopped
 
+  api:
+    build:
+      context: .
+      dockerfile: src/Api/Dockerfile
+    container_name: informix-migration-api
+    ports:
+      - "8081:8080"
+    environment:
+      - INFORMIX_CONN=Server=informix:9089;Database=migration_db;UID=informix;PWD=in4mix;
+    depends_on:
+      informix:
+        condition: service_healthy
+    restart: unless-stopped
+
 volumes:
   informix_data:
